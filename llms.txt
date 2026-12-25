@@ -1,0 +1,39 @@
+# MaharaoTech
+
+> MaharaoTech builds SaaS platforms and custom business software for companies in the US, Canada, UK and Australia.
+
+- Based in Mohali, India, serving clients worldwide
+- Founder: Ankita Thakur (https://www.linkedin.com/in/ankita-thakur-821a00228/)
+- Projects typically start from US$5,000 (about CA$7,000), with paid discovery and fixed-price milestones
+- Clients own the full source code and IP on payment
+- Uses AI coding tools such as Claude Code, with senior engineers reviewing every change
+- Contact: hello@maharaotech.com, WhatsApp +91 62844 43294, free 30-minute call: https://cal.com/maharao-tech-ucvcos/30min
+
+## Services
+
+- [SaaS and marketplace development](https://maharaotech.com/saas-development)
+- [Custom business software development](https://maharaotech.com/custom-business-software-development)
+- [Custom ERP development](https://maharaotech.com/custom-erp-development)
+- [Restaurant POS software development](https://maharaotech.com/restaurant-pos-software-development)
+- [AI development and automation](https://maharaotech.com/ai-development)
+- [ADA website accessibility](https://maharaotech.com/ada-website-accessibility)
+- [CTO and development team for startups](https://maharaotech.com/technical-partner)
+- [About](https://maharaotech.com/about)
+- [Contact](https://maharaotech.com/contact)
+
+## Case studies
+
+- [Fizzy OS](https://maharaotech.com/work/fizzy-os): All-in-one hospitality operating system for restaurants, bars and cafes in Canada, including multi-location groups. Results: 9 Canadian cities with restaurants using it; 7 provinces' tax rates built in; 2 years of product development.
+- [BuildPro ERP](https://maharaotech.com/work/buildpro-erp): A multi-project, multi-company ERP for construction companies, from estimate to handover. Results: 10 connected modules; 21 user roles built in; 50+ ready-to-use screens.
+- [MockOrbit](https://maharaotech.com/work/mockorbit): Mock test platform for competitive exam students, with paid plans for coaching institutes, colleges and universities. Results: 2 months from zero to the first live batch; 61 institutes signed up; 261 students signed up.
+- [SellerShield](https://maharaotech.com/work/sellershield): A Windows app and Android scanner that help Meesho sellers check returns, file claims with proof and see their real profit. Results: 3 months to a working product and the first new sellers onboarded; 28,000+ orders processed for one seller's accounts in SellerShield; 2 apps working together: Windows desktop and Android scanner.
+
+## Articles
+
+- [How AI coding tools like Claude Code help us deliver faster](https://maharaotech.com/blog/ai-coding-tools-faster-delivery): What AI coding agents actually do on a client project, what they don't, and why it lowers the price without lowering the bar.
+- [Where AI automation actually pays off for restaurants and small businesses](https://maharaotech.com/blog/ai-automation-for-restaurants-and-small-businesses): Voice AI phone orders, WhatsApp ordering and automatic win-back offers: three AI automations we've built into a real platform, and how to judge your own.
+- [Working with a remote software team in India from the US, Canada, UK or Australia](https://maharaotech.com/blog/remote-software-team-india): How time-zone overlap, weekly updates and two-week demos make a remote team feel close, and what to agree before you start.
+- [How much does a custom ERP cost?](https://maharaotech.com/blog/custom-erp-cost): What moves the price of a custom ERP, what a small first module buys, and how to budget for one in stages.
+- [Custom ERP or off-the-shelf for a construction company?](https://maharaotech.com/blog/custom-erp-vs-off-the-shelf-construction): When a construction company should buy an ERP, when custom pays off, and a simple test to decide before you spend anything.
+- [How to keep a restaurant POS taking orders when the internet drops](https://maharaotech.com/blog/pos-offline-mode): Why offline mode has to be designed in from the start, and what to plan for when you build or buy a POS.
+- [How much does a SaaS MVP cost, and what should it include?](https://maharaotech.com/blog/saas-mvp-cost-and-scope): What a SaaS MVP should include, what to leave out, what moves the price, and when multi-tenancy matters.
